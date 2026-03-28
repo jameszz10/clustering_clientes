@@ -1,0 +1,25 @@
+# Datos 
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+*.parquet
+
+# Modelos 
+models/*.pkl
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
